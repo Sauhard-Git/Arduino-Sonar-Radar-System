@@ -186,7 +186,7 @@ This project demonstrates the practical implementation of **Ultrasonic Distance 
 
 ### 🎥 Demo Video
 
-https://github.com/user-attachments/assets/6c3d5ba3-536c-47a2-8061-b38964436996
+https://github.com/user-attachments/assets/3e611269-8b2d-4336-b5c0-52ad0e0e068f
 
 ---
 
