@@ -140,35 +140,7 @@ This project demonstrates the practical implementation of **Ultrasonic Distance 
 
 ---
 
-# 💡 Sample Code
 
-```cpp
-#include <Servo.h>
-
-Servo radarServo;
-
-void setup() {
-  radarServo.attach(6);
-}
-
-void loop() {
-
-  // Scan Left to Right
-  for(int angle = 0; angle <= 180; angle++){
-    radarServo.write(angle);
-    delay(15);
-  }
-
-  // Scan Right to Left
-  for(int angle = 180; angle >= 0; angle--){
-    radarServo.write(angle);
-    delay(15);
-  }
-
-}
-```
-
----
 
 # 🚀 Future Improvements
 
@@ -202,43 +174,19 @@ void loop() {
 
 ### 📷 Hardware Setup
 
-<p align="center">
-<img src="Images/setup.jpg" width="850">
-</p>
-
----
-
-### 📷 Sonar Scanning
-
-<p align="center">
-<img src="Images/scanning.jpg" width="850">
-</p>
+<img width="1280" height="960" alt="WhatsApp Image 2026-07-06 at 8 32 10 PM (1)" src="https://github.com/user-attachments/assets/d203bacb-9cd8-439c-8e94-03c0f21f6ac2" />
 
 ---
 
 ### 📷 Object Detection
 
-<p align="center">
-<img src="Images/object_detected.jpg" width="850">
-</p>
-
----
-
-### 📷 LCD Display
-
-<p align="center">
-<img src="Images/lcd_display.jpg" width="850">
-</p>
+<img width="1280" height="960" alt="WhatsApp Image 2026-07-06 at 8 32 10 PM" src="https://github.com/user-attachments/assets/c0ae0877-2774-4336-b3d5-f42d10b85cdf" />
 
 ---
 
 ### 🎥 Demo Video
 
-<p align="center">
-
-https://github.com/user-attachments/assets/YOUR_VIDEO_LINK
-
-</p>
+https://github.com/user-attachments/assets/6c3d5ba3-536c-47a2-8061-b38964436996
 
 ---
 
